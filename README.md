@@ -43,7 +43,9 @@ The screenshot captures a selected interval from the Icarus VCD and the full-run
 | Yosys 0.52, generic synthesis and structural checks | [Cell breakdown](results/synthesis.txt) |
 | Icarus replay of the synthesized netlist | [Run log](results/netlist.log) |
 
-Each execution runs the same assertions and must produce the same summary. The [versioned summary](results/summary.txt) records all three runs. Generic cell statistics can include scope metadata. They do not measure device utilization, area, power or timing.
+As a negative control, [three deliberately faulty variants](results/faults.txt) each compiled and then triggered a testbench failure. Run `python3 scripts/faults.py` to repeat this check in temporary directories. The failures in that log are expected.
+
+Each clean execution runs the same assertions and must produce the same summary. The [versioned summary](results/summary.txt) records all three runs. Generic cell statistics can include scope metadata. They do not measure device utilization, area, power or timing.
 
 ## Reproduce on Linux
 
@@ -75,4 +77,4 @@ Which suffix survives a match? Why does the Mealy waveform change before the cor
 
 [Icarus documentation](https://steveicarus.github.io/iverilog/) · [Verilator guide](https://verilator.org/guide/latest/) · [Yosys documentation](https://yosyshq.readthedocs.io/projects/yosys/en/latest/) · [MIT](LICENSE)
 
-Related project · `Verilog-Digital-Logic-Library`
+Related project · [Verilog-Digital-Logic-Library](https://github.com/CircuitSage25/Verilog-Digital-Logic-Library)

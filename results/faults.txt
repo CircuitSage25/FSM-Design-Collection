@@ -1,0 +1,3 @@
+DETECTED Lose overlapping match | FATAL: bench.sv:43: Moore after edge           5
+DETECTED Shorten green | FATAL: bench.sv:45: traffic phase           3
+DETECTED Suppress change | FATAL: bench.sv:47: vending cycle           2
