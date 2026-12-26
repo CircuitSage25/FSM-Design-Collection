@@ -77,4 +77,4 @@ Which suffix survives a match? Why does the Mealy waveform change before the cor
 
 [Icarus documentation](https://steveicarus.github.io/iverilog/) · [Verilator guide](https://verilator.org/guide/latest/) · [Yosys documentation](https://yosyshq.readthedocs.io/projects/yosys/en/latest/) · [MIT](LICENSE)
 
-Related project · [Verilog-Digital-Logic-Library](https://github.com/CircuitSage25/Verilog-Digital-Logic-Library)
+Related project · [Verilog-Sequential-Circuits](https://github.com/CircuitSage25/Verilog-Sequential-Circuits)
