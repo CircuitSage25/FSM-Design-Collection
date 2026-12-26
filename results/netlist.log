@@ -1,0 +1,3 @@
+VCD info: dumpfile build/trace.vcd opened for output.
+PASS 2339 cycles | 206 matches | 528 sales | 5 change | 12 credit/coin pairs
+tb/bench.sv:73: $finish called at 23390000 (1ps)

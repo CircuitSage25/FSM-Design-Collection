@@ -1,0 +1,2 @@
+Overlapping Moore and Mealy detectors, an interlocked traffic controller and a vending machine with change.
+verilog iverilog yosys rtl-design finite-state-machine moore-machine mealy-machine
