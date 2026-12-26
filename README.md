@@ -1,6 +1,6 @@
 # Verilog finite state machines
 
-[![RTL and gate-level regression](https://github.com/CircuitSage25/FSM-Design-Collection/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/CircuitSage25/FSM-Design-Collection/actions/workflows/verify.yml)
+[![Verilog RTL](assets/verilog.svg)](rtl/design.v) [![RTL and gate-level regression](https://github.com/CircuitSage25/FSM-Design-Collection/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/CircuitSage25/FSM-Design-Collection/actions/workflows/verify.yml)
 
 Explore overlapping sequence detection, traffic light sequencing and vending machine payments with three controllers on a shared clock.
 
