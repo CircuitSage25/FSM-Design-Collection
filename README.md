@@ -89,4 +89,4 @@ Which suffix survives a match? Why does the Mealy waveform change before the cor
 
 [Icarus documentation](https://steveicarus.github.io/iverilog/) · [Verilator guide](https://verilator.org/guide/latest/) · [Yosys documentation](https://yosyshq.readthedocs.io/projects/yosys/en/latest/) · [MIT](LICENSE)
 
-[Portfolio](https://github.com/CircuitSage25/ECE-Engineering-Portfolio) · [All five simulations](https://github.com/CircuitSage25/ECE-Engineering-Portfolio/blob/main/DAY_1_RESULTS.md) · [Verilog-Sequential-Circuits](https://github.com/CircuitSage25/Verilog-Sequential-Circuits)
+[Portfolio](https://github.com/CircuitSage25/ECE-Engineering-Portfolio) · [Digital logic results](https://github.com/CircuitSage25/ECE-Engineering-Portfolio/blob/main/DIGITAL_LOGIC_RESULTS.md) · [Verilog-Sequential-Circuits](https://github.com/CircuitSage25/Verilog-Sequential-Circuits)
