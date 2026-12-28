@@ -81,6 +81,10 @@ The junction illustrates sequencing with ideal ticks. It has no fault monitor, p
 
 Prove eventual service and mutual exclusion formally, then implement configurable phase durations. Generic cell counts can include scope metadata and do not establish physical area, power or timing.
 
+## RTL and netlist comparison
+
+`make verify` [compares the traces](scripts/compare.py) of all 7 monitored outputs from the first reset edge at 5 ns. It checks settled values and transition times, including X and Z bits, and reports the first difference. See `build/comparison.txt` for the interval checked. This covers the simulated inputs with zero gate delays.
+
 ## Interview questions
 
 Which suffix survives a match? Why does the Mealy waveform change before the corresponding Moore output?
