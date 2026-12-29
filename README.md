@@ -4,17 +4,38 @@
 
 Explore overlapping sequence detection, traffic light sequencing and vending machine payments with three controllers on a shared clock.
 
-[**Verilog RTL**](rtl/design.v) · [SystemVerilog testbench](tb/bench.sv) · [Waveform](results/simulation.png) · [Run logs](results/summary.txt)
+[**Verilog RTL**](rtl/design.v) · [SystemVerilog testbench](tb/bench.sv) · [Required](#simulation-results-required) · [Observed](#simulation-results-observed) · [Run logs](results/summary.txt)
 
 ## 2,339 clock cycles checked
 
 The stream `10101` should produce two matches. A detector that drops the final 1 after its first match misses the second.
 
-The first two matches occur on the 35 ns and 55 ns edges. The traffic lights never showed simultaneous greens during the run.
+## Simulation Results (Required)
 
-![Verilog finite state machines with the simulated signals and full run summary](results/simulation.png)
+The annotated reference below pairs the test requirements with the original simulation output.
 
-The screenshot shows a selected interval of the Icarus VCD. Times are in nanoseconds, buses use hexadecimal and X marks an unknown value.
+The stream `10101` must yield two overlapping matches. The Mealy output leads the Moore output at each match.
+
+![Annotated reference for Sequence, traffic and payment control](results/simulation.png)
+
+## Simulation Results (Observed)
+
+Native GTKWave 3.3.121 capture from the Icarus Verilog simulation. Marker times are in nanoseconds and bus values are hexadecimal.
+
+**37 ns** · After the first matching edge at 35 ns, `moore=1` and `mealy=0`. The next matching edge is at 55 ns.
+
+![GTKWave capture of Sequence, traffic and payment control](results/gtkwave.png)
+
+<details>
+<summary>Reopen this waveform in GTKWave</summary>
+
+After installing the project dependencies and GTKWave, run `make verify` from the repository root. Open the generated trace with the saved signal layout and marker.
+
+```sh
+gtkwave -6 -r results/gtkwave.rc build/trace.vcd results/gtkwave.gtkw
+```
+
+</details>
 
 ## Architecture and operating rules
 
@@ -55,7 +76,7 @@ PASS 2339 cycles | 206 matches | 528 sales | 5 change | 12 credit/coin pairs
 From the repository root on Linux, use `make sim` for an Icarus trace or `make verify` for the full regression, including fault injection. Open `build/trace.vcd` or `build/netlist.vcd` in GTKWave.
 
 <details>
-<summary><strong>Install dependencies and reproduce the screenshot</strong></summary>
+<summary><strong>Install dependencies and reproduce the annotated reference</strong></summary>
 
 Use Python 3.10+, GNU Make, a C++ compiler and Verilator 5 with timing support. On Ubuntu 24.04 or Debian 13, from the repository root, run
 
@@ -64,10 +85,10 @@ sudo apt-get update
 sudo apt-get install -y make g++ python3 iverilog verilator yosys gtkwave
 make sim                  # Icarus and VCD
 make verify               # both simulators, synthesis, netlist, faults and docs
-gtkwave build/trace.vcd   # optional graphical inspection
+gtkwave -6 -r results/gtkwave.rc build/trace.vcd results/gtkwave.gtkw
 ```
 
-For a fresh screenshot, install Playwright in a Python virtual environment, run `python -m playwright install chromium` and use `make capture`. The script uses system Chromium if available. It refreshes the files under `results/`.
+For a fresh annotated reference, install Playwright in a Python virtual environment, run `python -m playwright install chromium` and use `make capture`. The script uses system Chromium if available. It leaves the GTKWave capture unchanged.
 
 [RTL](rtl/design.v) contains the hardware. [Testbench](tb/bench.sv) holds the reference checks. [Scripts](scripts/) automate builds, documentation checks and trace rendering. Local outputs including `netlist.vcd` stay under ignored `build/`.
 

@@ -1,0 +1,33 @@
+[size] 1490 483
+[pos] 20 20
+*-14.45531233 37000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[timestart] 0
+[sst_width] 1
+[signals_width] 316
+[sst_expanded] 0
+@200
+-Stimulus
+@28
+bench.clk
+@28
+bench.rst
+@28
+bench.bit_in
+@22
+bench.coin[1:0]
+@200
+-Controller outputs
+@28
+bench.mealy
+@28
+bench.moore
+@22
+bench.ns[2:0]
+@22
+bench.ew[2:0]
+@22
+bench.credit[1:0]
+@28
+bench.vend
+@28
+bench.change
